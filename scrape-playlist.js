@@ -5,6 +5,12 @@ const PLAYLISTS = [
   { url: 'https://music.youtube.com/playlist?list=PLYuJsrss8DN_k1YXDMFmPMJiMojiOZjAY', name: '2026-03' },
   { url: 'https://music.youtube.com/playlist?list=PLYuJsrss8DN8dI53TsCLO2kr7j0qG6cDD', name: '2026-04' },
   { url: 'https://music.youtube.com/playlist?list=PLYuJsrss8DN-zlTZhOBbahbFt0iQVdz_k', name: '2026-05' },
+  { url: 'https://music.youtube.com/playlist?list=PLYuJsrss8DN9dDFUriIUbCQdR_cu7cLVJ', name: '2026-06' },
+  { url: 'https://music.youtube.com/playlist?list=PLAJnUbi2Nx3Q', name: '2026-07' },
+  { url: 'https://music.youtube.com/playlist?list=PLfzQtSpRmstI', name: '2026-08' },
+  { url: 'https://music.youtube.com/playlist?list=PLHHMVQbs6F6s', name: '2026-09' },
+  { url: 'https://music.youtube.com/playlist?list=PLL8O0g76NEt8', name: '2026-10' },
+  { url: 'https://music.youtube.com/playlist?list=PLKwGk9fjaPwI', name: '2026-11' },
 ];
 
 // MusicBrainz year lookup (rate-limited to 1 req/s as per API guidelines)
