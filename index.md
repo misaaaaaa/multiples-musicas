@@ -10,7 +10,11 @@ Listas de reproducción mensuales con discos en rotación de cada periodo. Músi
 
 | Mes | Playlist Youtube | Tabla |
 | --- | --- | --- |
-| Julio | [2026-07](https://music.youtube.com/playlist?list=PLAJnUbi2Nx3Q) | ---  |
+| Noviembre | [2026-11](https://music.youtube.com/playlist?list=PLKwGk9fjaPwI) | [2026-11.md](2026/2026-11.md) |
+| Octubre | [2026-10](https://music.youtube.com/playlist?list=PLL8O0g76NEt8) | [2026-10.md](2026/2026-10.md) |
+| Septiembre | [2026-09](https://music.youtube.com/playlist?list=PLHHMVQbs6F6s) | [2026-09.md](2026/2026-09.md) |
+| Agosto | [2026-08](https://music.youtube.com/playlist?list=PLfzQtSpRmstI) | [2026-08.md](2026/2026-08.md) |
+| Julio | [2026-07](https://music.youtube.com/playlist?list=PLAJnUbi2Nx3Q) | [2026-07.md](2026/2026-07.md) |
 | Junio | [2026-06](https://music.youtube.com/playlist?list=PLYuJsrss8DN9dDFUriIUbCQdR_cu7cLVJ) | [2026-06.md](2026/2026-06.md)  |
 | Mayo | [2026-05](https://music.youtube.com/playlist?list=PLYuJsrss8DN-zlTZhOBbahbFt0iQVdz_k&si=4eBtVbLzUghq4Hfi) | [2026-05.md](2026/2026-05.md) |
 | Abril | [2026-04](https://music.youtube.com/playlist?list=PLYuJsrss8DN8dI53TsCLO2kr7j0qG6cDD&si=5cYTljNNYdiQo8aG) | [2026-04.md](2026/2026-04.md) |
